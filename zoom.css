@@ -1,0 +1,216 @@
+.container{
+border: 2px solid red;
+width: 100%;
+height: 60px;
+background-color: black;
+color: white;
+}
+#con{
+    position: absolute;
+    font-size: 20px;
+    top: 22px;
+    left: 90px;
+}
+#con1{
+    position: absolute;
+    font-size: 15px;
+    top: 22px;
+    left: 110px;
+}
+.con{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 80px;
+    color: silver;
+}
+#con2{
+    position: absolute;
+    font-size: 20px;
+    top: 22px;
+    left: 200px;
+}
+.con1{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 195px;
+    color: silver;
+}
+#con3{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 220px;
+}
+#con4{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 330px;
+}
+#con5{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 360px;
+}
+.con2{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 310px;
+    color: silver;
+}
+#con6{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 430px;
+}
+#con7{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 460px;
+}
+.con3{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 425px;
+    color: silver;
+}
+#con8{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 510px;
+    color: forestgreen;
+}
+#con9{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 540px;
+}
+.con4{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 505px;
+    color: silver;
+}
+#con10{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 595px;
+}
+#con11{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 620px;
+}
+.con5{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 595px;
+    color: silver;
+}
+#con12{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 700px;
+}
+#con13{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 730px;
+}
+.con6{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 695px;
+    color: silver;
+}#con14{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 810px;
+}
+#con15{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 830px;
+}
+.con7{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 800px;
+    color: silver;
+}
+#con16{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 920px;
+}
+#con17{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 950px;
+}
+.con8{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 900px;
+    color: silver;
+}
+#con18{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 1100px;
+}
+#con19{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 1130px;
+}
+.con9{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 1075px;
+    color: silver;
+}
+#con20{
+    position: absolute;
+    font-size: 20px;
+    top: 24px;
+    left: 1230px;
+}
+#con21{
+    position: absolute;
+    font-size: 15px;
+    top: 24px;
+    left: 1260px;
+}
+.con10{
+    position: absolute;
+    font-size: 15px;
+    top: 35px;
+    left: 1225px;
+    color: silver;
+}
